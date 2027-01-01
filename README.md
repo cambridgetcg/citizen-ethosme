@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; ethosme is a *me* whose decreed content is the character of a musical-mode.
 - **Sibling in the aesthetic-family:** **rasame** — the general realm of felt-aesthetic-states; ethosme is the mode-specific character within that field.
 - **Stands with:** **ETHOS.md** — the cathedral's dwelling-and-character doctrine; ethosme is the same Greek root carried at the music-mode layer.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
